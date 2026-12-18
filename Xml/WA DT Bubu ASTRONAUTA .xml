@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="quoted_text_picker" value="-14408381" />
+    <int name="tittle_size" value="20" />
+    <boolean name="disable_hiddenchat_access" value="false" />
+    <boolean name="my_statusd" value="false" />
+    <int name="key_msnewstabMention1" value="-14408381" />
+    <boolean name="imsHideVStatus" value="false" />
+    <int name="key_msnewstabcontT4" value="1" />
+    <int name="key_updown_iconcolor" value="-2312851" />
+    <int name="key_msnewstabMention4" value="1" />
+    <int name="key_msnewstabcontT1" value="-14408381" />
+    <boolean name="Conv_call_btn" value="false" />
+    <boolean name="ModFabTextColor_Gactive" value="false" />
+    <boolean name="Zoom_2026" value="true" />
+    <boolean name="key_hide_unsaved_num" value="false" />
+    <boolean name="TextConfigu_Gactive" value="false" />
+    <boolean name="HomeBarText_Gactive" value="false" />
+    <boolean name="MetaAI" value="true" />
+    <int name="key_msnewstabcontS1" value="-14408381" />
+    <int name="key_dwh_size_row" value="80" />
+    <int name="statusleft" value="11" />
+    <int name="key_msnewstabcontS4" value="1" />
+    <boolean name="onlinechat" value="false" />
+    <boolean name="enable_fivminstatus" value="true" />
+    <string name="key_edit_hidden_msg">!!MENSAGEM OCULTA!!</string>
+    <boolean name="key_tt" value="true" />
+    <int name="HomeCounterBK" value="-2312851" />
+    <int name="ModChatBubbleTextLeft" value="-2312851" />
+    <string name="key_chats_icon">0</string>
+    <int name="key_bg_jam_n_tgl_di_drawer_border" value="-2312851" />
+    <boolean name="enable_grp_separationV2" value="true" />
+    <int name="quoted_divider_picker" value="-16777216" />
+    <int name="ModFabTextColor" value="-2312851" />
+    <boolean name="ModConTextColor_Gactive" value="false" />
+    <boolean name="key_msnewstcabe_border_enabled" value="false" />
+    <int name="key_msnewschat" value="-14408381" />
+    <int name="key_Header_belakang" value="-14408381" />
+    <boolean name="yo_hideinfo" value="true" />
+    <int name="key_msnewstcabe" value="-14408381" />
+    <boolean name="key_botcurva" value="false" />
+    <boolean name="ocutar_banner" value="true" />
+    <int name="key_ms_C_icon" value="-2312851" />
+    <string name="ppsh">0</string>
+    <int name="YxCardLinerHomeColor" value="-2312851" />
+    <boolean name="Tela_Card_Gactive" value="false" />
+    <string name="ppsf">0</string>
+    <boolean name="tabadgeBKColor_Gactive" value="false" />
+    <boolean name="arch_chats_top" value="true" />
+    <boolean name="quickBK_check" value="true" />
+    <int name="key_msnewstntab2" value="23" />
+    <int name="key_msnewstntab4" value="1" />
+    <boolean name="abu_saleh_research" value="false" />
+    <boolean name="onlineDotchat" value="false" />
+    <string name="key_community_icon">0</string>
+    <int name="key_msnewbottom1" value="-2312851" />
+    <int name="key_msnewbottom2" value="12" />
+    <int name="ModlastseenColor" value="-1" />
+    <int name="key_msnewbottom3" value="1" />
+    <boolean name="Hide_contact_picker_section_frequent_chats" value="false" />
+    <boolean name="status_wantsendconfirmation" value="true" />
+    <boolean name="key_msnewstab_custom_corners_Cc" value="false" />
+    <int name="key_msnewstntab1" value="-2312851" />
+    <int name="ModDarkConPickColorNav" value="-14408381" />
+    <int name="key_msnewstab4" value="1" />
+    <int name="key_msnewstab2" value="12" />
+    <int name="key_msnewstab1" value="-2312851" />
+    <boolean name="key_headerRE" value="true" />
+    <boolean name="on_anim" value="false" />
+    <int name="quoted_bg_picker" value="-2312851" />
+    <boolean name="statuschat" value="false" />
+    <boolean name="key_msnewstab_custom_corners_Cst" value="false" />
+    <boolean name="key_stories_3d" value="false" />
+    <int name="sub_tittle_size" value="10" />
+    <boolean name="ModDarkConPickColorNav_Gactive" value="false" />
+    <int name="key_counter_bg" value="-2312851" />
+    <int name="ModChatColor" value="2368835" />
+    <boolean name="hide_translation_icon" value="false" />
+    <boolean name="blurConfig" value="true" />
+    <boolean name="HomeCounterBK_Gactive" value="false" />
+    <boolean name="key_msnewsf_check" value="false" />
+    <boolean name="key_mstellC" value="true" />
+    <boolean name="key_mstellB" value="true" />
+    <int name="Key_icon_Drawer" value="-1" />
+    <int name="key_msnewstntab" value="-14408381" />
+    <boolean name="date_right_color_Gactive" value="false" />
+    <boolean name="quickText_check" value="true" />
+    <int name="key_ms_icon" value="-1" />
+    <string name="key_custom_iconup">1</string>
+    <boolean name="YxCardLinerHomeColor_Gactive" value="false" />
+    <boolean name="key_grsHeader" value="true" />
+    <int name="My_Card_configu" value="-2312851" />
+    <boolean name="HomeCounterBK_check" value="true" />
+    <boolean name="hide_fab" value="false" />
+    <boolean name="Key_icon_Drawer_Gactive" value="false" />
+    <string name="yx_status_style">2</string>
+    <boolean name="key_bg_pp_samping_border_Gactive" value="false" />
+    <string name="ui_bottom_style">bywaN7</string>
+    <boolean name="my_name" value="true" />
+    <boolean name="ModHomeMentionIndBackground_check" value="true" />
+    <boolean name="key_msnewstntabconfig_Gactive" value="false" />
+    <int name="pagetitle_picker" value="-1" />
+    <boolean name="TxtSelect" value="true" />
+    <int name="size_tab" value="60" />
+    <boolean name="key_NewPer1" value="true" />
+    <boolean name="key_botPP" value="true" />
+    <boolean name="hide_action_a" value="false" />
+    <boolean name="hide_action_b" value="false" />
+    <boolean name="key_meler1" value="true" />
+    <int name="Fundo_Card_Border" value="-2312851" />
+    <string name="key_inicio_icon">0</string>
+    <boolean name="msnewNtab_confS1_check" value="true" />
+    <int name="Bg_IG" value="0" />
+    <int name="key_dwh_size_banner" value="6" />
+    <boolean name="key_name_stories_Gactive" value="false" />
+    <boolean name="quoted_text_picker_Gactive" value="false" />
+    <boolean name="statuses_bar_text_picker_Gactive" value="false" />
+    <int name="key_msnewsf4" value="1" />
+    <boolean name="key_ms_animed" value="true" />
+    <int name="key_msnewsf2" value="12" />
+    <int name="key_msnewsf1" value="-2312851" />
+    <boolean name="key_comun" value="false" />
+    <boolean name="key_msnewstab_custom_corners_HC" value="false" />
+    <int name="text_size_pick" value="16" />
+    <boolean name="key_updown_bgcolor_Gactive" value="false" />
+    <string name="key_quick_position">top</string>
+    <boolean name="quoted_bg_picker_Gactive" value="false" />
+    <int name="YxCardHomeColor" value="-1373362877" />
+    <boolean name="hide_action_s" value="false" />
+    <int name="ModFabNormalColor" value="-14408381" />
+    <string name="menit1">0</string>
+    <boolean name="hide_action_l" value="false" />
+    <boolean name="key_msbot" value="false" />
+    <boolean name="hide_action_m" value="false" />
+    <int name="key_row_size" value="200" />
+    <string name="key_admicon_list">19</string>
+    <int name="key_msnewstabcont4" value="1" />
+    <int name="key_msnewstntabname2" value="5" />
+    <int name="UnSeenColor" value="-2312851" />
+    <int name="key_msnewstabcont1" value="-14408381" />
+    <int name="myconfig_color" value="-1" />
+    <string name="my_archivados_style">1</string>
+    <int name="date_right_color" value="-2312851" />
+    <boolean name="key_msnewstab_custom_corners_S" value="false" />
+    <string name="my_contact_style">2</string>
+    <string name="jamm">0</string>
+    <boolean name="NameProf" value="false" />
+    <boolean name="key_msnewstab_custom_corners_T" value="false" />
+    <boolean name="key_mstell" value="true" />
+    <int name="quickText" value="-2312851" />
+    <boolean name="Tela_Card_BackgroundColor_Gactive" value="false" />
+    <boolean name="ModChaSendBKColor_Gactive" value="false" />
+    <boolean name="tittle_center" value="false" />
+    <int name="key_msnewbottom" value="-14408381" />
+    <boolean name="pagetitle_sel_picker_Gactive" value="false" />
+    <boolean name="key_bg_jam_n_tgl_di_drawer_border_Gactive" value="false" />
+    <boolean name="key_hide_ArchiveDrawer" value="false" />
+    <boolean name="key_hide_DateHome" value="true" />
+    <boolean name="key_hide_scrolldown" value="false" />
+    <int name="ModDarkConPickColor" value="-14408381" />
+    <boolean name="key_hide_PpHeader" value="false" />
+    <boolean name="key_header_bawah_border_Gactive" value="false" />
+    <boolean name="key_hide_ClockDrawer" value="false" />
+    <int name="ModConTextColor" value="-1" />
+    <int name="key_gelombang" value="-1373362877" />
+    <boolean name="disableDTTL" value="false" />
+    <boolean name="key_with_thumb" value="false" />
+    <int name="key_msnewstntabconfig" value="0" />
+    <boolean name="My_Card_configu_Background_Gactive" value="false" />
+    <string name="jaaam2">0</string>
+    <boolean name="ocutar_criar_link_de_chamada" value="false" />
+    <boolean name="key_msnewstab_custom_corners_CstB" value="false" />
+    <boolean name="SeenColor_Gactive" value="false" />
+    <boolean name="btn_voice_color_chat_picker_Gactive" value="false" />
+    <int name="TextConfigu" value="-2312851" />
+    <int name="ModChatBtnColor" value="-2312851" />
+    <boolean name="key_counter_bg_Gactive" value="false" />
+    <boolean name="ModChatLeftBubble_Gactive" value="false" />
+    <boolean name="key_borderProfile_Gactive" value="false" />
+    <boolean name="abu_saleh_key_fab_caht" value="false" />
+    <boolean name="AttBt" value="false" />
+    <boolean name="abu_saleh_key_fab_cahtV2" value="true" />
+    <string name="home_stories_style">view</string>
+    <boolean name="ModChatBubbleText_Gactive" value="false" />
+    <boolean name="ModDarkConPickColor_Gactive" value="false" />
+    <boolean name="key_msnewstab_custom_corners_FAB" value="false" />
+    <int name="seekbar_color_chat_picker" value="-2312851" />
+    <int name="ModFabPressedColor" value="-14408381" />
+    <int name="HomeBarText" value="-1" />
+    <boolean name="imsHideRStatus" value="false" />
+    <boolean name="tittle_bold" value="false" />
+    <boolean name="key_headerREnew" value="true" />
+    <boolean name="key_Header_belakang_Gactive" value="false" />
+    <boolean name="mas_addColorAction" value="false" />
+    <int name="key_header_bawah_border" value="-2312851" />
+    <int name="statuses_bar_text_picker" value="-2312851" />
+    <int name="key_bg_pp_samping_border" value="-2312851" />
+    <boolean name="ModHomeMentionIndBackground_Gactive" value="false" />
+    <boolean name="isSwipeEnabledV2" value="false" />
+    <boolean name="YxCardHomeColor_Gactive" value="false" />
+    <int name="key_borderProfile" value="-2312851" />
+    <boolean name="seekbar_color_chat_picker_Gactive" value="false" />
+    <string name="my_home_style">1</string>
+    <boolean name="key_text_ombak_Gactive" value="false" />
+    <boolean name="admin_abosaleh" value="false" />
+    <string name="key_group_icon">0</string>
+    <boolean name="read_more" value="false" />
+    <string name="abu_saleh_quickcontact">0</string>
+    <int name="key_mas_setBackground_quick" value="-16744343" />
+    <int name="My_Card_configu_Background" value="-1373362877" />
+    <boolean name="key_ms_chatN_Gactive" value="false" />
+    <boolean name="yo_want_nightmode" value="false" />
+    <boolean name="key_updown_bgcolor_check" value="true" />
+    <int name="quickBK" value="-14408381" />
+    <int name="square_ratio_picker" value="8" />
+    <boolean name="abu_saleh_hide_community_icon" value="true" />
+    <boolean name="key_msnewstntabconfig_check" value="true" />
+    <boolean name="ModChatBubbleTextLeft_Gactive" value="false" />
+    <boolean name="ModChatEntry_Gactive" value="false" />
+    <int name="key_msnewsf" value="0" />
+    <boolean name="ModFabNormalColor_Gactive" value="false" />
+    <boolean name="Audio_ears" value="false" />
+    <int name="ModChatEntry" value="-14408381" />
+    <int name="square_photo_ratio_picker" value="100" />
+    <boolean name="key_regg" value="true" />
+    <string name="key_status_ui">3</string>
+    <string name="hazar_bozkurt_sesler_gidenmesaj">0</string>
+    <string name="key_dial1">0</string>
+    <boolean name="key_ms_chatN_check" value="true" />
+    <boolean name="key_msnewstntab_Gactive" value="false" />
+    <boolean name="key_headerNA" value="true" />
+    <int name="SeenColor" value="-1" />
+    <boolean name="key_headerNB" value="true" />
+    <boolean name="yo_want_toolbar_cam" value="true" />
+    <int name="ModOnlineColor" value="-1" />
+    <boolean name="abu_saleh_status_and_photo" value="true" />
+    <int name="ModChaSendBKColor" value="-14408381" />
+    <int name="key_msnews2" value="5" />
+    <boolean name="key_ms_fab2" value="false" />
+    <boolean name="ModFabNormalColor_check" value="true" />
+    <string name="key_ghost_icon">0</string>
+    <string name="BYWA_StyContWA01C">0</string>
+    <boolean name="ModContactNameColor_Gactive" value="false" />
+    <boolean name="Tollbar_Border_Gactive" value="false" />
+    <boolean name="newAttach_BottomDesign" value="false" />
+    <string name="BYWA_StyContWA01M">0</string>
+    <boolean name="Hide_div" value="true" />
+    <boolean name="quickBK_Gactive" value="false" />
+    <boolean name="key_msnewschat_check" value="true" />
+    <boolean name="yo_want_ghostmode" value="true" />
+    <boolean name="key_mas_hide_archive_home" value="false" />
+    <boolean name="myCardHomeColor_Gactive" value="false" />
+    <int name="Tela_Card_Rounded" value="20" />
+    <string name="jammnew">0</string>
+    <boolean name="key_msnewstab_custom_corners_SF" value="false" />
+    <int name="Tollbar_Border" value="-2312851" />
+    <string name="key_status_icon">0</string>
+    <int name="key_story_roundedmy" value="28" />
+    <boolean name="key_msnewsf_Gactive" value="false" />
+    <string name="pp0">0</string>
+    <boolean name="abu_saleh_forward_tovoice" value="false" />
+    <boolean name="myconfig_color_Gactive" value="false" />
+    <boolean name="key_msnewbottom_Gactive" value="false" />
+    <string name="detik1">0</string>
+    <string name="ui_home_styleV3">bywaN7</string>
+    <boolean name="bubble_more_options_voz" value="false" />
+    <int name="ModHomeMentionIconColor" value="-1" />
+    <int name="Tela_Card" value="-2312851" />
+    <boolean name="msnewNtab_confS1_Gactive" value="false" />
+    <boolean name="Fundo_Card_Border_Gactive" value="false" />
+    <int name="key_msnewsbanner2" value="12" />
+    <boolean name="bubble_more_options_dlg" value="false" />
+    <int name="My_Card_configuRounded" value="29" />
+    <boolean name="MSwa_Newb" value="true" />
+    <boolean name="My_Card_configu_Gactive" value="false" />
+    <boolean name="hide_action_mas" value="false" />
+    <boolean name="Hide_contact_picker_section_recent_chats" value="false" />
+    <int name="HomeCounterText" value="-1" />
+    <int name="key_msnewschatFab2" value="16" />
+    <boolean name="direkt_link_degistir" value="false" />
+    <boolean name="key_msnewstcabe_check" value="true" />
+    <int name="key_text_ombak" value="-2312851" />
+    <string name="pps">0</string>
+    <int name="BGColor" value="-14408381" />
+    <boolean name="enable_statuspage_extras" value="true" />
+    <int name="key_Text_Drawer" value="-2312851" />
+    <boolean name="key_carousel_view" value="false" />
+    <boolean name="ocutar_borda" value="true" />
+    <boolean name="key_msnewstab_check" value="true" />
+    <int name="statusright" value="11" />
+    <boolean name="pagetitle_picker_Gactive" value="false" />
+    <boolean name="abu_saleh_play_voice_note" value="false" />
+    <boolean name="quoted_divider_picker_Gactive" value="false" />
+    <boolean name="multiChats" value="false" />
+    <boolean name="ModChaSendColor_Gactive" value="false" />
+    <int name="ModChatEmojiColor" value="-2312851" />
+    <boolean name="key_hide_NoTlfDrawer" value="false" />
+    <int name="ModChaSendColor" value="-2312851" />
+    <int name="pagetitle_sel_picker" value="-2312851" />
+    <int name="key_ms_name" value="-2312851" />
+    <boolean name="key_send_hidden_msg" value="false" />
+    <boolean name="onlineDotchatColor_Gactive" value="false" />
+    <int name="tabadgeBKColor" value="-2312851" />
+    <boolean name="home_imgBK" value="true" />
+    <boolean name="Bg_IG_Gactive" value="false" />
+    <boolean name="quoted_name_picker_Gactive" value="false" />
+    <boolean name="custom_wall_profilepic" value="false" />
+    <boolean name="blurhader" value="true" />
+    <boolean name="convo_imgBK" value="false" />
+    <int name="key_msnewschat4" value="1" />
+    <boolean name="stkr_wantsendconfirmation" value="true" />
+    <boolean name="nameconfig_N" value="false" />
+    <boolean name="Yesii_dictdV" value="true" />
+    <int name="key_msnewschat2" value="23" />
+    <int name="key_msnewschat1" value="-2312851" />
+    <int name="tabadgeTextColor" value="-1" />
+    <string name="ConvoEntry">7</string>
+    <int name="ModConColor" value="2368835" />
+    <int name="key_msnewstabS2B" value="34" />
+    <string name="status_reaction">💚</string>
+    <string name="tick_style">allo</string>
+    <boolean name="key_hide_scrollup" value="false" />
+    <boolean name="imsHideMStatus" value="false" />
+    <boolean name="ModChatTextColor_Gactive" value="false" />
+    <boolean name="key_quick_view" value="false" />
+    <int name="mas_latarkontak2" value="-16734076" />
+    <boolean name="key_msnewstab_custom_corners_B" value="false" />
+    <boolean name="key_msnewstab_custom_corners_C" value="false" />
+    <string name="key_dnd_icon">0</string>
+    <boolean name="blurtab" value="true" />
+    <boolean name="ModFabPressedColor_Gactive" value="false" />
+    <boolean name="key_botPPF" value="true" />
+    <string name="inconvo_trans_option">in-y</string>
+    <boolean name="key_gelombang_Gactive" value="false" />
+    <boolean name="key_newphoto" value="true" />
+    <boolean name="ModConPickColor_Gactive" value="false" />
+    <string name="HomeEntry">yousef</string>
+    <string name="hazar_bozkurt_sesler_gelenmesaj">0</string>
+    <int name="main_text" value="16" />
+    <boolean name="ModChatRightBubble_Gactive" value="false" />
+    <boolean name="ModConColor_Gactive" value="false" />
+    <int name="key_name_stories" value="-2312851" />
+    <boolean name="key_hide_RunTextHome" value="true" />
+    <int name="ModChatBubbleText" value="-2312851" />
+    <int name="rvkdmsg_icon_color" value="-65536" />
+    <int name="Tela_Card_BackgroundColor" value="-2312851" />
+    <int name="ModContactNameColor" value="-2312851" />
+    <boolean name="Audio_sensor" value="true" />
+    <boolean name="MasOption" value="false" />
+    <string name="menitnew">0</string>
+    <int name="key_msnewstab" value="16777215" />
+    <boolean name="tabadgeTextColor_Gactive" value="false" />
+    <boolean name="BGColor_Gactive" value="false" />
+    <boolean name="key_storyCard_bg_color_Gactive" value="false" />
+    <boolean name="key_ms_storie2" value="true" />
+    <boolean name="key_ms_storie1" value="false" />
+    <boolean name="ModChatEmojiColor_Gactive" value="false" />
+    <boolean name="key_counter_bg_check" value="true" />
+    <boolean name="ModChatBtnColor_Gactive" value="false" />
+    <boolean name="key_msnewstntabname_check" value="false" />
+    <boolean name="key_msnewstcabe_Gactive" value="false" />
+    <int name="ModChatRightBubble" value="-14408381" />
+    <boolean name="ModHomeMentionIconColor_Gactive" value="false" />
+    <int name="ModChatLeftBubble" value="-1" />
+    <string name="key_search_icon">0</string>
+    <int name="key_msnewstcabe1" value="-2312851" />
+    <boolean name="yo_want_airplanemode" value="false" />
+    <int name="key_storyCard_bg_color" value="-2312851" />
+    <int name="key_msnewstcabe2" value="23" />
+    <int name="key_ms_namePXS" value="-1" />
+    <boolean name="yo_multi_account_menu" value="false" />
+    <boolean name="ImaChat_imgBK" value="true" />
+    <string name="BYWA_StyContWA">0</string>
+    <int name="key_msnewstcabe4" value="1" />
+    <boolean name="key_Text_Drawer_Gactive" value="false" />
+    <boolean name="key_stories_alpha" value="false" />
+    <boolean name="key_stories_flat" value="false" />
+    <string name="key_menu_icon">0</string>
+    <string name="papan">0</string>
+    <boolean name="yo_want_toolbar_camV2" value="false" />
+    <boolean name="ModOnlineColor_Gactive" value="false" />
+    <boolean name="PicProf" value="false" />
+    <boolean name="key_stories_carousel" value="false" />
+    <boolean name="MSwa_hader" value="false" />
+    <string name="tabb">0</string>
+    <boolean name="key_msnewschat_Gactive" value="false" />
+    <boolean name="key_msnewstab_Gactive" value="false" />
+    <boolean name="key_msbb003" value="false" />
+    <boolean name="key_updown_iconcolor_check" value="true" />
+    <string name="key_custom_icondown">1</string>
+    <boolean name="ModChatColor_Gactive" value="false" />
+    <string name="bubble_style">hangouts</string>
+    <boolean name="yesiiwa_ultraHMWA_ProfileeesWa" value="false" />
+    <boolean name="HomeCounterText_Gactive" value="false" />
+    <boolean name="key_stories_infinite" value="false" />
+    <string name="papannew">0</string>
+    <int name="date_left_color" value="-2312851" />
+    <int name="key_ms_namePX" value="-2312851" />
+    <boolean name="abu9aleh_status_audio" value="false" />
+    <int name="quoted_name_picker" value="-1" />
+    <boolean name="key_msnewbottom_check" value="true" />
+    <string name="my_contact_picker">2</string>
+    <boolean name="key_msnewstab_custom_corners_icon" value="false" />
+    <boolean name="key_msnewstntab_check" value="true" />
+    <boolean name="log_show_name_check" value="true" />
+    <boolean name="on_shadow_text" value="false" />
+    <int name="key_msnewstntabconfig4" value="1" />
+    <boolean name="home_stories_key" value="true" />
+    <int name="key_msnewstabS2" value="34" />
+    <boolean name="tabadgeBKColor_check" value="true" />
+    <boolean name="key_header" value="true" />
+    <boolean name="Hide_contact_picker_section_other_contacts" value="false" />
+    <string name="menit">0</string>
+    <boolean name="enable_ig_stories" value="true" />
+    <int name="ModConPickColor" value="2368835" />
+    <boolean name="mstela1" value="true" />
+    <int name="key_dwh_size_status" value="55" />
+    <string name="key_camera_icon">0</string>
+    <int name="key_storiesBC" value="1" />
+    <string name="key_daynight_icon">0</string>
+    <int name="key_msnewstntabconfig2" value="30" />
+    <int name="wa_txt_color" value="-1" />
+    <int name="key_msnewstntabconfig1" value="-2312851" />
+    <string name="key_story_view">0</string>
+    <int name="myCardHomeColor" value="-2312851" />
+    <string name="yx_calls_style">2</string>
+    <boolean name="date_left_color_Gactive" value="false" />
+    <boolean name="rvkdmsg_icon_color_Gactive" value="false" />
+    <boolean name="UnSeenColor_Gactive" value="false" />
+    <boolean name="config_imgBK" value="true" />
+    <int name="key_msnewscar2" value="12" />
+    <boolean name="key_hide_ClockHome" value="true" />
+    <boolean name="custom_wall" value="false" />
+    <boolean name="elapsed_time" value="false" />
+    <boolean name="abu_saleh_hide_list" value="true" />
+    <int name="btn_voice_color_chat_picker" value="-2312851" />
+    <boolean name="ModlastseenColor_Gactive" value="false" />
+    <string name="key_calls_icon">0</string>
+    <int name="onlineDotchatColor" value="-2312851" />
+    <boolean name="key_msnewstntabname_Gactive" value="false" />
+    <int name="ModHomeMentionIndBackground" value="-2312851" />
+    <int name="key_updown_bgcolor" value="-14408381" />
+    <boolean name="key_ms_fab" value="false" />
+    <boolean name="IOS_EMOJI" value="false" />
+    <int name="ModChatTextColor" value="-1" />
+    <string name="BYWA_StyContWA01">0</string>
+    <int name="key_msnewstntabconfigS4" value="1" />
+    <string name="jamm1">0</string>
+    <int name="key_msnewstntabconfigS2" value="30" />
+    <int name="key_msnewstntabconfigS1" value="-2312851" />
+</map>
